@@ -13,4 +13,4 @@ The SIPBS Hacky Hours run approximately monthly (usually the last Tuesday of the
 
 ## Previous sessions
 
-- [2022-05-24](2022-05-24)
+- [2022-05-24](Hacky-Hour-2022-05-24)
