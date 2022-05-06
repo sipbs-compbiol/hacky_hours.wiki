@@ -8,8 +8,8 @@ The SIPBS Hacky Hours run approximately monthly (usually the last Tuesday of the
 
 **To submit questions in advance of the session, please use the [issues page for this repository](https://github.com/sipbs-compbiol/hacky_hours/issues)**
 
-- [Why do we manage (some) questions on the issues page?](issues-page-questions)
-- [How do I ask a good question?](asking-a-good-question)
+- [Why do we manage (some) questions on the issues page?](Why-do-we-manage-(some)-questions-on-the-issues-page%3F)
+- [How do I ask a good question?](How-do-I-ask-a-good-question%3F)
 
 ## Previous sessions
 
